@@ -11,14 +11,34 @@ Resultado: compilação concluída sem erros. O mesmo projeto inclui `compilar.b
 ## Operações funcionais
 
 Os mesmos casos foram executados nas três versões (Socket, RPC e RMI):
+RESULTADOS DOS TESTES FUNCIONAIS
 
-| Operação | Entrada | Resultado esperado | Resultado observado |
-|---|---:|---:|---:|
-| Soma | 10 e 5 | 15 | 15.0 |
-| Subtração | 10 e 5 | 5 | 5.0 |
-| Multiplicação | 10 e 5 | 50 | 50.0 |
-| Divisão | 10 e 5 | 2 | 2.0 |
-| Divisão por zero | 10 e 0 | Mensagem de erro | "Não é possível dividir por zero." |
+As três implementações foram executadas com sucesso.
+
+SOCKET TCP:
+- Soma: 10 + 5 = 15
+- Subtração: 10 - 5 = 5
+- Multiplicação: 10 * 5 = 50
+- Divisão: 10 / 5 = 2
+- Divisão por zero: erro tratado.
+
+RPC:
+- Soma: 10 + 5 = 15
+- Subtração: 10 - 5 = 5
+- Multiplicação: 10 * 5 = 50
+- Divisão: 10 / 5 = 2
+- Divisão por zero: erro tratado.
+
+JAVA RMI:
+- Soma: 10 + 5 = 15
+- Subtração: 10 - 5 = 5
+- Multiplicação: 10 * 5 = 50
+- Divisão: 10 / 5 = 2
+- Divisão por zero: erro tratado.
+
+CONCLUSAO:
+As três implementações apresentaram os resultados
+esperados durante os testes funcionais.
 
 Resultado: todos os casos funcionaram nas três implementações.
 
